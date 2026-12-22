@@ -5,9 +5,9 @@
 
   <article>
     {% if page is defined %}
-      {{ <marked html={page.content} /> }}
+      {{ page.content | safe }}
     {% else %}
-      {{ <marked html={section.content} /> }}
+      {{ section.content | safe }}
     {% endif %}
   </article>
 

@@ -21,15 +21,3 @@
 {% component linklist() -%}
   {{ body | regex_replace(pattern='\\]\\(https?://(?:www[.])?([^/?)#]+)', rep='<small>$1</small>$0') | markdown | safe }}
 {%- endcomponent %}
-
-{% component marked(html: string) -%}
-  {%- if '==' in html -%}
-    {# The first alternative protects markup and code. Only the second captures text to mark. #}
-    {{- html
-      | regex_replace(pattern='(?s)(<pre\\b.*?</pre>|<code\\b.*?</code>|<[^>]+>)|==(<a [^>]+>[^<]+</a>|[^\\s=<>](?:[^=<>\\n]*[^\\s=<>])?)==', rep='$1<mark>$2</mark>')
-      | replace(from='<mark></mark>', to='')
-      | safe -}}
-  {%- else -%}
-    {{ html | safe }}
-  {%- endif -%}
-{%- endcomponent %}

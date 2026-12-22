@@ -5,7 +5,7 @@
 
   {% set posts = get_section(path="marginalia/posts/_index.md") %}
   <article>
-    {{ <marked html={section.content} /> }}
+    {{ section.content | safe }}
 
     <div class="marginalia-feed">
       {% for post in posts.pages %}
@@ -13,7 +13,7 @@
           <a class="primary" href="{{ post.permalink | safe }}">
             <time datetime="{{ post.date | date(format='%Y-%m-%d') }}">{{ post.date | date(format="%b %-d, %Y") }}</time>
           </a>
-          {{ <marked html={post.content} /> }}
+          {{ post.content | safe }}
         </article>
       {% endfor %}
     </div>

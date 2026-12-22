@@ -6,14 +6,14 @@ aliases = ["/web/websites/", "/web/webindex/"]
 <div class="sidebyside">
 <div>
 
-# WEBRING? NO.<br>==LINK DUMP!== {.left}
+# WEBRING? NO.<br><mark>LINK DUMP!</mark> {.left}
 
 <small>[[read the manifesto]](@/thoughts/web-beyond-platforms.md)</small>
 
 </div>
 <nav class="tree" aria-label="Sections">
 
-==$ tree ~/web/==
+<mark>$ tree ~/web/</mark>
 
 - [souls/](#souls) <small>personal sites</small>
 - [oddities/](#oddities) <small>weird stuff</small>
@@ -23,12 +23,12 @@ aliases = ["/web/websites/", "/web/webindex/"]
 </nav>
 </div>
 
-## ==souls==
+## <mark>souls</mark>
 
 {% <linklist> %}
 
 - [マリウス Belongings](https://マリウス.com/belongings/)
-- [so1o's Profile](https://so1o.xyz/@thatso1oguy)
+- [so1o's Profile](https://so1o.xyz/)
 - [Osteophage Links](https://osteophage.neocities.org/links)
 - [Duducat's Website](https://duducat.moe/)
 - [Sabrina's Space](https://sabrinas.space/)
@@ -49,7 +49,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 
 {% </linklist> %}
 
-## ==oddities==
+## <mark>oddities</mark>
 
 {% <linklist> %}
 
@@ -93,7 +93,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 
 {% </linklist> %}
 
-## ==gears==
+## <mark>gears</mark>
 
 {% <linklist> %}
 
@@ -147,7 +147,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 
 {% </linklist> %}
 
-## ==scrolls==
+## <mark>scrolls</mark>
 
 {% <linklist> %}
 

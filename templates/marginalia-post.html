@@ -8,6 +8,6 @@
     {% if page.date %}
       <time datetime="{{ page.date | date(format='%Y-%m-%d') }}">{{ page.date | date(format="%b %-d, %Y") }}</time>
     {% endif %}
-    {{ <marked html={page.content} /> }}
+    {{ page.content | safe }}
   </article>
 {% endblock body %}
