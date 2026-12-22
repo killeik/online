@@ -3,13 +3,24 @@ title = "infinite-index"
 template = "page.html"
 aliases = ["/web/websites/", "/web/webindex/"]
 +++
-# {{ <primarylink href="/thoughts/web-beyond-platforms/" text="The Web Beyond Platforms" /> }}
+<div class="sidebyside">
+<div>
 
-<nav class="sidebyside" aria-label="Sections">
+# WEBRING? NO.<br>==LINK DUMP!==&nbsp;&nbsp;
 
-[[souls]](#souls) [[oddities]](#oddities) [[gears]](#gears) [[scrolls]](#scrolls)
+<small>[[read the manifesto]](@/thoughts/web-beyond-platforms.md)</small>
+
+</div>
+<nav aria-label="Sections">
+
+==$ tree ~/web/==<br>
+<span class="gray">|--</span> [souls/](#souls)&nbsp;&nbsp;&nbsp;&nbsp; <small>personal sites</small><br>
+<span class="gray">|--</span> [oddities/](#oddities)&nbsp; <small>weird stuff</small><br>
+<span class="gray">|--</span> [gears/](#gears)&nbsp;&nbsp;&nbsp;&nbsp; <small>tools</small><br>
+<span class="gray">`--</span> [scrolls/](#scrolls)&nbsp;&nbsp; <small>reading</small>
 
 </nav>
+</div>
 
 ## ==souls==
 
