@@ -5,7 +5,7 @@ updated = 2026-05-12T11:08:04+03:00
 template = "page.html"
 +++
 
-<div class="sidebyside setup">
+<div class="sidebyside">
 
 ```ascii
   ,           ,
@@ -19,27 +19,16 @@ template = "page.html"
        "-"
 ```
 
-<nav id="tools-that-i-use-and-have-used-for-some-time-now" aria-label="Current setup">
+<nav class="tree" id="tools-that-i-use-and-have-used-for-some-time-now" aria-label="Current setup">
 
 # TINKERING<mark>_</mark> {.left}
 
-System
-: [Omarchy](#distributions) / [Hyprland](#desktop)
-
-Terminal
-: [Ghostty](#terminal) / [Zsh](#shell) / [Yadm](#dotfiles)
-
-Apps
-: [Zen](#browser) / [Obsidian](#notes) / [Helix](#editor)
-
-Passwords
-: [KeePassXC + KeePassDX](#passwords)
-
-Sync & RSS
-: [Syncthing](#sync) / [Miniflux](#rss)
-
-Home lab
-: [OpenWrt + laptop](#selfhosting)
+- <mark>System</mark> [Omarchy](#distributions) / [Hyprland](#desktop)
+- <mark>Terminal</mark> [Ghostty](#terminal) / [Zsh](#shell) / [Yadm](#dotfiles)
+- <mark>Apps</mark> [Zen](#browser) / [Obsidian](#notes) / [Helix](#editor)
+- <mark>Passwords</mark> [KeePassXC + KeePassDX](#passwords)
+- <mark>Sync & RSS</mark> [Syncthing](#sync) / [Miniflux](#rss)
+- <mark>Home lab</mark> [OpenWrt + laptop](#selfhosting)
 
 </nav>
 </div>
@@ -64,7 +53,7 @@ The tools I keep using usually have something in common: they give me control wi
 
 ## <mark>distributions</mark>
 
-<mark>[Omarchy](https://github.com/basecamp/omarchy)</mark>
+<mark>+ [Omarchy](https://github.com/basecamp/omarchy)</mark>
 : Arch, but with dotfiles, defaults, and its own mirror. Not really a distro, but not just a config either, idk. A complete opinionated setup that still feels like Arch underneath.
 
 [Fedora](https://fedoraproject.org/workstation/)
@@ -75,7 +64,7 @@ The tools I keep using usually have something in common: they give me control wi
 
 ## <mark>desktop</mark>
 
-<mark>[Hyprland](https://hypr.land/)</mark>
+<mark>+ [Hyprland](https://hypr.land/)</mark>
 : Takes more effort than Sway, but feels like a first-class Wayland citizen. Vaxry is not only building a tiling compositor, but also tools that make it feel less restrictive: the [Hypr ecosystem](https://wiki.hypr.land/Hypr-Ecosystem/) and [plugins](https://hypr.land/plugins/).
 
 [Gnome](https://www.gnome.org/)
@@ -86,7 +75,7 @@ The tools I keep using usually have something in common: they give me control wi
 
 ## <mark>terminal</mark>
 
-<mark>[Ghostty](https://ghostty.org/)</mark>
+<mark>+ [Ghostty](https://ghostty.org/)</mark>
 : Great tabs and splits by default, so I do not need tmux for terminal layout. Live reload and dark/light theme switching are nice too.
 
 [Foot](https://codeberg.org/dnkl/foot)
@@ -97,7 +86,7 @@ The tools I keep using usually have something in common: they give me control wi
 
 ## <mark>shell</mark>
 
-<mark>[Zsh](https://www.zsh.org/)</mark>
+<mark>+ [Zsh](https://www.zsh.org/)</mark>
 : A lot of power without a big framework. Add [P10k instant theme](https://github.com/romkatv/powerlevel10k/blob/master/README.md), [fzf-tab](https://github.com/Aloxaf/fzf-tab), [autosuggestions](https://github.com/zsh-users/zsh-autosuggestions), and [syntax highlighting](https://github.com/zsh-users/zsh-syntax-highlighting), and it starts to feel like a starship.
 
 [Bash](https://www.gnu.org/software/bash/) + [ble.sh](https://github.com/akinomyoga/ble.sh/blob/master/README.md)
@@ -105,7 +94,7 @@ The tools I keep using usually have something in common: they give me control wi
 
 ## <mark>dotfiles</mark>
 
-<mark>[Yadm](https://yadm.io/)</mark>
+<mark>+ [Yadm](https://yadm.io/)</mark>
 : Simple and predictable because it is fully Git, but still handles harder use cases with simple templates.
 
 [Chezmoi](https://www.chezmoi.io/)
@@ -116,12 +105,12 @@ The tools I keep using usually have something in common: they give me control wi
 
 ## <mark>browser</mark>
 
-<mark>[Zen](https://zen-browser.app/)</mark>
+<mark>+ [Zen](https://zen-browser.app/)</mark>
 : From alpha to stable beta. Firefox-based, but with its own interface ideas, privacy focus, and weirdly powerful things like the mods store.
 
 ## <mark>notes</mark>
 
-<mark>[Obsidian](https://obsidian.md/)</mark>
+<mark>+ [Obsidian](https://obsidian.md/)</mark>
 : Not open source, but has great community support. Stable, polished, and easy to extend.
 
 [Logseq](https://logseq.com/)
@@ -132,7 +121,7 @@ The tools I keep using usually have something in common: they give me control wi
 
 ## <mark>editor</mark>
 
-<mark>[Helix](https://helix-editor.com/)</mark>
+<mark>+ [Helix](https://helix-editor.com/)</mark>
 : A simple and fast Neovim-like experience with batteries included. Selection first, then action. Multiple cursors without building a huge config.
 
 [Neovim](https://neovim.io/)
@@ -140,17 +129,17 @@ The tools I keep using usually have something in common: they give me control wi
 
 ## <mark>passwords</mark>
 
-<mark>[KeePassXC](https://keepassxc.org/)</mark> + <mark>[KeePassDX](https://www.keepassdx.com/)</mark>
+<mark>+ [KeePassXC](https://keepassxc.org/)</mark> + <mark>[KeePassDX](https://www.keepassdx.com/)</mark>
 : Local, easy, and simple, with ssh-agent support, browser integration, and an Android app. Best of the best.
 
 ## <mark>sync</mark>
 
-<mark>[Syncthing](https://syncthing.net/)</mark>
+<mark>+ [Syncthing](https://syncthing.net/)</mark>
 : Sync between devices without leaving the local network. I just disabled public discovery.
 
 ## <mark>rss</mark>
 
-<mark>[Miniflux](https://miniflux.app/)</mark>
+<mark>+ [Miniflux](https://miniflux.app/)</mark>
 : Simplistic and fast RSS reader. The developer brings strong opinions brutally enough to keep it focused on reading feeds and avoid bloat. I also installed [RSS-Bridge](https://rss-bridge.org/) to expand its capabilities.
 
 ## <mark>network</mark>
