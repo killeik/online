@@ -6,18 +6,19 @@ aliases = ["/web/websites/", "/web/webindex/"]
 <div class="sidebyside">
 <div>
 
-# WEBRING? NO.<br>==LINK DUMP!==&nbsp;&nbsp;
+# WEBRING? NO.<br>==LINK DUMP!== {.left}
 
 <small>[[read the manifesto]](@/thoughts/web-beyond-platforms.md)</small>
 
 </div>
-<nav aria-label="Sections">
+<nav class="tree" aria-label="Sections">
 
-==$ tree ~/web/==<br>
-<span class="gray">|--</span> [souls/](#souls)&nbsp;&nbsp;&nbsp;&nbsp; <small>personal sites</small><br>
-<span class="gray">|--</span> [oddities/](#oddities)&nbsp; <small>weird stuff</small><br>
-<span class="gray">|--</span> [gears/](#gears)&nbsp;&nbsp;&nbsp;&nbsp; <small>tools</small><br>
-<span class="gray">`--</span> [scrolls/](#scrolls)&nbsp;&nbsp; <small>reading</small>
+==$ tree ~/web/==
+
+- [souls/](#souls) <small>personal sites</small>
+- [oddities/](#oddities) <small>weird stuff</small>
+- [gears/](#gears) <small>tools</small>
+- [scrolls/](#scrolls) <small>reading</small>
 
 </nav>
 </div>
@@ -27,10 +28,10 @@ aliases = ["/web/websites/", "/web/webindex/"]
 {% <linklist> %}
 
 - [マリウス Belongings](https://マリウス.com/belongings/)
-- [so1o.xyz](https://so1o.xyz/@thatso1oguy)
+- [so1o's Profile](https://so1o.xyz/@thatso1oguy)
 - [Osteophage Links](https://osteophage.neocities.org/links)
-- [duducat.moe](https://duducat.moe/)
-- [sabrinas.space -](https://sabrinas.space/)
+- [Duducat's Website](https://duducat.moe/)
+- [Sabrina's Space](https://sabrinas.space/)
 - [Writing an OS in Rust](https://os.phil-opp.com/)
 - [Welcome to \~tilde.club\~](https://tilde.club/)
 - [Sounds of System Breakdown - Afloat](https://sosbmusic.com/afloat)
@@ -56,7 +57,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 - [WhoSampled](https://www.whosampled.com/)
 - [Web Design Museum](https://www.webdesignmuseum.org/)
 - [Webtiles](https://webtiles.kicya.net/)
-- [url.town](https://url.town/)
+- [The omg.lol Web Directory](https://url.town/)
 - [Neolurk](https://neolurk.org/)
 - [MSCHF](https://mschf.com/)
 - [Metazooa](https://metazooa.com/)
@@ -120,7 +121,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 - [Workout Cool](https://workout.cool/en)
 - [The W3C Markup Validation Service](https://validator.w3.org/)
 - [The Scroll Art Museum](https://scrollart.org/)
-- [explainshell.com](https://www.explainshell.com/)
+- [Explain Shell Commands](https://www.explainshell.com/)
 - [Debuggex visual regex tester](https://www.debuggex.com/)
 - [Oldschool PC Font Pack](https://int10h.org/oldschool-pc-fonts/showcase/)
 - [Fancy Cool Text Generator](https://fontgenerator.cool/)
@@ -128,7 +129,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 - [SoBrief](https://sobrief.com)
 - [Oh Shit, Git!?!](https://ohshitgit.com/)
 - [Free in-browser .msg viewer](https://msg-viewer.pages.dev/)
-- [meet.hn](https://meet.hn/)
+- [Meet Hacker News](https://meet.hn/)
 - [Learn Git Branching](https://learngitbranching.js.org/)
 - [Kagi Search - A Premium Search Engine](https://kagi.com/)
 - [John Doe's page](https://john-doe.neocities.org/)
@@ -140,9 +141,9 @@ aliases = ["/web/websites/", "/web/webindex/"]
 - [ANSI Escape Codes](https://ansi.tools/)
 - [Anna's Archive](https://annas-archive.org/)
 - [AlternativeTo](https://alternativeto.net/)
-- [64.surf](https://64.surf/)
-- [16colo.rs](https://16colo.rs/)
-- [0x0.st](https://0x0.st/)
+- [Store a File in a URL](https://64.surf/)
+- [ANSI and ASCII Art Archive](https://16colo.rs/)
+- [0x0 File Hosting](https://0x0.st/)
 
 {% </linklist> %}
 

@@ -110,6 +110,16 @@ th {
 	padding: 0 0.5em;
 }
 
+.left { text-align: left; }
+
+.tree {
+	p { margin: 0 0 0.25em; }
+	ul { padding-left: 4ch; }
+	li::marker { content: '|-- '; color: $gray; }
+	li:last-child::marker { content: '`-- '; }
+	a { display: inline-block; min-width: 10ch; }
+}
+
 .widthtocontent {
 	width: max-content;
 }
