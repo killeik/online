@@ -4,17 +4,21 @@ date = 2024-10-27
 updated = 2026-05-16T15:59:36+03:00
 template = "page.html"
 +++
-{% <sidebyside> %}
+<div class="sidebyside portrait">
+<div>
 
-{% <widthtocontent> %}
+# SUMMON <mark>ME</mark> {.left}
 
-# SUMMON ME
+<div class="tree">
 
-- [TELEGRAM](http://t.me/killeik)
-- [EMAIL](mailto:sixwingedkilleik@gmail.com)
-- [GITHUB](https://github.com/killeik)
+<mark>$ tree ~/contact/</mark>
 
-{% </widthtocontent> %}
+- <span>Telegram</span> [@killeik](http://t.me/killeik)
+- <span>GitHub</span> [killeik](https://github.com/killeik)
+- <span>Email</span> [sixwingedkilleik@gmail.com](mailto:sixwingedkilleik@gmail.com)
+
+</div>
+</div>
 
 ```ascii
               -                               -
@@ -48,4 +52,4 @@ template = "page.html"
                              -
 ```
 
-{% </sidebyside> %}
+</div>

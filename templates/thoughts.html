@@ -4,16 +4,22 @@
   {% include "partials/header.html" %}
 
   <article>
-    <div class="sidebyside">
-      <div class="widthtocontent">
-        <h3><em>it whispers to you</em></h3>
-        <ul>
-          {% for thought in section.pages %}
-            <li><a href="{{ thought.permalink | safe }}">{{ thought.title }}</a></li>
-          {% endfor %}
-        </ul>
+    <div class="sidebyside portrait">
+      <div>
+        <h1 class="left">IT <mark>WHISPERS</mark><br>TO YOU</h1>
+        <nav class="tree" aria-label="Articles">
+          <p><mark>$ tree ~/thoughts/</mark></p>
+          <ul>
+            {% for thought in section.pages %}
+              <li>
+                {% set published = thought.date | date(format="%Y-%m-%d") %}
+                <time datetime="{{ published }}">{{ published }}</time>
+                <a href="{{ thought.permalink | safe }}">{{ thought.toc[0].title | default(value=thought.title) }}</a>
+              </li>
+            {% endfor %}
+          </ul>
+        </nav>
       </div>
-
       {{ section.content | safe }}
     </div>
   </article>
