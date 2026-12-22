@@ -1,7 +1,7 @@
 $primary: #e01b24;
 $foreground: #faebd7;
 $background: #000;
-$gray: #333;
+$gray: #444;
 $scale: min(2.3vw, 1.5rem);
 $font-main: VGA, Braille, 'VGA Cyrillic', monospace;
 
@@ -70,14 +70,15 @@ a {
 	color: $gray;
 }
 
-li::marker {
-	content: '• ';
+ul > li::marker {
+	content: '+ ';
 	color: $primary;
 }
 
 ul,
 ol {
 	margin: auto;
+	padding-inline-start: 2ch;
 }
 
 h1,
@@ -109,8 +110,14 @@ th {
 	padding: 0 0.5em;
 }
 
-.webindex {
-	align-items: stretch;
+.left { text-align: left; }
+
+.tree {
+	p { margin: 0 0 0.25em; }
+	ul { padding-left: 4ch; }
+	li::marker { content: '|-- '; color: $gray; }
+	li:last-child::marker { content: '`-- '; }
+	a { display: inline-block; min-width: 10ch; }
 }
 
 .widthtocontent {
@@ -123,22 +130,46 @@ th {
 	border: 0;
 }
 
-.card {
-	display: flex;
-	justify-content: space-between;
-	flex-direction: column;
-	max-width: 15em;
-	border: 0.15em outset $primary;
-	margin: 0.3em auto;
-	padding: 0.5em;
+li a:is(:hover, :focus-visible) {
+	background: $primary;
+	color: $background;
+	opacity: 1;
+}
 
-	a {
-		text-decoration: none;
+h2 > mark:only-child, a > small {
+	display: flex;
+	align-items: center;
+	gap: 1ch;
+}
+
+mark, mark a {
+	color: $primary;
+	background: none;
+}
+
+h2 > mark:only-child::after, a > small::before {
+	content: "";
+	flex: 1;
+	border-top: 1px solid;
+}
+
+a:has(> small) {
+	display: flex;
+	text-decoration: none;
+	overflow-wrap: anywhere;
+}
+
+a > small {
+	flex: auto;
+	color: $gray;
+
+	&::before {
+		margin-left: 1ch;
+		border-top: 2px dashed;
 	}
 
-	* {
-		margin: auto;
-		text-align: center;
+	@media (max-width: 36em) {
+		display: none;
 	}
 }
 
