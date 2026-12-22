@@ -114,10 +114,18 @@ th {
 
 .tree {
 	p { margin: 0 0 0.25em; }
-	ul { padding-left: 4ch; }
+	ul {
+		padding-left: 4ch;
+		font-size: clamp(1rem, 4vw, 1.3rem);
+		line-height: 1.4;
+	}
 	li::marker { content: '|-- '; color: $gray; }
 	li:last-child::marker { content: '`-- '; }
-	a { display: inline-block; min-width: 10ch; }
+}
+
+nav.tree li > :first-child {
+	display: inline-block;
+	min-width: 10ch;
 }
 
 .widthtocontent {
@@ -186,8 +194,13 @@ a > small {
 	}
 }
 
-details {
-	text-align: center;
+dd { margin: 0 0 0.8em; }
+
+@media (min-width: 40em) {
+	dl {
+		display: grid;
+		grid-template-columns: 15ch 1fr;
+	}
 }
 
 pre,
