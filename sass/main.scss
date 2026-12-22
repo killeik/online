@@ -118,18 +118,18 @@ li a:is(:hover, :focus-visible) {
 	opacity: 1;
 }
 
-h2 > mark, a > small {
+h2 > mark:only-child, a > small {
 	display: flex;
 	align-items: center;
 	gap: 1ch;
 }
 
-h2 > mark {
+mark, mark a {
 	color: $primary;
 	background: none;
 }
 
-h2 > mark::after, a > small::before {
+h2 > mark:only-child::after, a > small::before {
 	content: "";
 	flex: 1;
 	border-top: 1px solid;

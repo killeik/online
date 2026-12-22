@@ -14,7 +14,7 @@
         </ul>
       </div>
 
-      {{ section.content | safe }}
+      {{ <marked html={section.content} /> }}
     </div>
   </article>
 {% endblock body %}

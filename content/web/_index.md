@@ -11,7 +11,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 
 </nav>
 
-## <mark>souls</mark>
+## ==souls==
 
 {% <linklist> %}
 
@@ -37,7 +37,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 
 {% </linklist> %}
 
-## <mark>oddities</mark>
+## ==oddities==
 
 {% <linklist> %}
 
@@ -81,7 +81,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 
 {% </linklist> %}
 
-## <mark>gears</mark>
+## ==gears==
 
 {% <linklist> %}
 
@@ -135,7 +135,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 
 {% </linklist> %}
 
-## <mark>scrolls</mark>
+## ==scrolls==
 
 {% <linklist> %}
 

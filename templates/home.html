@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 
 {% block body %}
-  {{ section.content | safe }}
+  {{ <marked html={section.content} /> }}
 
   <link rel="me" href="https://github.com/killeik">
   <link rel="me" href="https://t.me/killeik">

@@ -16,7 +16,7 @@
       <link href="{{ page.permalink | safe }}" />
       {% if page.updated %}<updated>{{ page.updated | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>{% elif page.date %}<updated>{{ page.date | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>{% endif %}
       <id>{{ page.permalink | safe }}</id>
-      <content type="html">{{ page.content | escape_html | safe }}</content>
+      <content type="html">{{ <marked html={page.content} /> | escape_html | safe }}</content>
     </entry>
   {% endfor %}
 </feed>
