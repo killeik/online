@@ -25,7 +25,7 @@ template = "page.html"
 
 - <mark>System</mark> [Omarchy](#distributions) / [Hyprland](#desktop)
 - <mark>Terminal</mark> [Ghostty](#terminal) / [Zsh](#shell) / [Yadm](#dotfiles)
-- <mark>Apps</mark> [Zen](#browser) / [Obsidian](#notes) / [Helix](#editor)
+- <mark>Apps</mark> [Helium](#browser) / [Obsidian](#notes) / [Helix](#editor)
 - <mark>Passwords</mark> [KeePassXC + KeePassDX](#passwords)
 - <mark>Sync & RSS</mark> [Syncthing](#sync) / [Miniflux](#rss)
 - <mark>Home lab</mark> [OpenWrt + laptop](#selfhosting)
@@ -105,7 +105,10 @@ The tools I keep using usually have something in common: they give me control wi
 
 ## <mark>browser</mark>
 
-<mark>+ [Zen](https://zen-browser.app/)</mark>
+<mark>+ [Helium](https://helium.computer/)</mark>
+: TODO. TL;DR: Mattermost kept leaking memory for me in Firefox.
+
+[Zen](https://zen-browser.app/)
 : From alpha to stable beta. Firefox-based, but with its own interface ideas, privacy focus, and weirdly powerful things like the mods store.
 
 ## <mark>notes</mark>
