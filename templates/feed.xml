@@ -16,7 +16,7 @@
       <link href="{{ page.permalink | safe }}" />
       {% if page.updated %}<updated>{{ page.updated | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>{% elif page.date %}<updated>{{ page.date | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>{% endif %}
       <id>{{ page.permalink | safe }}</id>
-      <content type="html">{% if page.extra.link is defined %}&lt;a class=&quot;primary&quot; href=&quot;{{ page.extra.link | escape_html | safe }}&quot;&gt;&lt;h3&gt;{{ page.title | escape_html | safe }}&lt;/h3&gt;&lt;/a&gt;{% endif %}{{ page.content | escape_html | safe }}</content>
+      <content type="html">{{ page.content | escape_html | safe }}</content>
     </entry>
   {% endfor %}
 </feed>

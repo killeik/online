@@ -64,38 +64,20 @@ collections:
       - { label: "Draft", name: "draft", widget: "boolean", default: false, required: false }
       - { label: "Body", name: "body", widget: "richtext" }
 
-  - name: "websites"
-    label: "Websites"
-    label_singular: "Website"
-    folder: "content/web/websites"
-    create: true
-    slug: "{{slug}}"
-    format: "toml-frontmatter"
-    editor:
-      preview: false
-    fields:
-      - { label: "Title", name: "title", widget: "string" }
-      - { label: "Date", name: "date", widget: "datetime", picker_utc: true }
-      - { name: "template", widget: "hidden", default: "website-card.html" }
-      - label: "Taxonomies"
-        name: "taxonomies"
-        widget: "object"
-        fields:
-          - { label: "Tags", name: "tags", widget: "list", default: ["webindex"] }
-      - label: "Extra"
-        name: "extra"
-        widget: "object"
-        fields:
-          - { label: "Link", name: "link", widget: "string" }
-      - { label: "Draft", name: "draft", widget: "boolean", default: false, required: false }
-      - { label: "Description", name: "body", widget: "richtext", required: false }
-
   - name: "pages"
     label: "Main pages"
     format: "toml-frontmatter"
     editor:
       preview: false
     files:
+      - label: "Webindex"
+        name: "webindex"
+        file: "content/web/_index.md"
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { name: "template", widget: "hidden", default: "page.html" }
+          - { name: "aliases", widget: "hidden", default: ["/web/websites/", "/web/webindex/"] }
+          - { label: "Body", name: "body", widget: "markdown" }
       - label: "Home"
         name: "home"
         file: "content/_index.md"

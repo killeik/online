@@ -17,3 +17,7 @@
 {% component youtube(id: string) -%}
 <iframe class="youtube-embed" src="https://www.youtube-nocookie.com/embed/{{ id }}" title="YouTube video" loading="lazy" allowfullscreen></iframe>
 {%- endcomponent %}
+
+{% component linklist() -%}
+  {{ body | regex_replace(pattern='\\]\\(https?://(?:www[.])?([^/?)#]+)', rep='<small>$1</small>$0') | markdown | safe }}
+{%- endcomponent %}
