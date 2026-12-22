@@ -121,7 +121,11 @@ th {
 	}
 	li::marker { content: '|-- '; color: $gray; }
 	li:last-child::marker { content: '`-- '; }
-	li > :first-child { display: inline-block; min-width: 9ch; }
+}
+
+nav.tree li > :first-child {
+	display: inline-block;
+	min-width: 10ch;
 }
 
 .widthtocontent {
