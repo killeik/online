@@ -5,7 +5,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 +++
 # {{ <primarylink href="/thoughts/web-beyond-platforms/" text="The Web Beyond Platforms" /> }}
 
-<nav aria-label="Sections">
+<nav class="sidebyside" aria-label="Sections">
 
 [[souls]](#souls) [[oddities]](#oddities) [[gears]](#gears) [[scrolls]](#scrolls)
 
@@ -21,7 +21,7 @@ aliases = ["/web/websites/", "/web/webindex/"]
 - [duducat.moe](https://duducat.moe/)
 - [sabrinas.space -](https://sabrinas.space/)
 - [Writing an OS in Rust](https://os.phil-opp.com/)
-- [Welcome to ~tilde.club~](https://tilde.club/)
+- [Welcome to \~tilde.club\~](https://tilde.club/)
 - [Sounds of System Breakdown - Afloat](https://sosbmusic.com/afloat)
 - [Generative Art Experiments](https://soham-saha.github.io/Gen_Art/index.html)
 - [Orteil's homepage](https://orteil.dashnet.org/)

@@ -110,7 +110,15 @@ th {
 	padding: 0 0.5em;
 }
 
-nav { text-align: center; }
+.widthtocontent {
+	width: max-content;
+}
+
+.youtube-embed {
+	width: 100%;
+	aspect-ratio: 16 / 9;
+	border: 0;
+}
 
 li a:is(:hover, :focus-visible) {
 	background: $primary;
@@ -153,16 +161,6 @@ a > small {
 	@media (max-width: 36em) {
 		display: none;
 	}
-}
-
-.widthtocontent {
-	width: max-content;
-}
-
-.youtube-embed {
-	width: 100%;
-	aspect-ratio: 16 / 9;
-	border: 0;
 }
 
 .marginalia-feed {
