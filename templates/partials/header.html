@@ -19,13 +19,11 @@
       </ul>
     </details>
     <span>
-      {%- set links = page.translations if page is defined else versions | default(value=[{"lang":lang}]) -%}
-      {%- for v in links | sort(attribute="lang") -%}
-        {% if not loop.first %}/{% endif %}
-        {%- if v.lang == lang -%}{{ lang | upper }}
-        {%- else -%}<a href="{{ v.permalink | replace(from=config.base_url, to="") | safe }}">{{ v.lang | upper }}</a>
-        {%- endif -%}
-      {%- endfor -%}
+      {%- set versions = page?.translations or section?.translations or [] -%}
+      {%- if versions | length < 2 -%}EN
+      {%- elif lang == "en" -%}EN/<a href="/ru{{ current_path | safe }}">RU</a>
+      {%- else -%}<a href="{{ current_path[3:] | safe }}">EN</a>/RU
+      {%- endif -%}
     </span>
   </nav>
 </header>

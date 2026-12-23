@@ -1,7 +1,6 @@
 {% extends "base.html" %}
 
 {% block body %}
-  {% set versions = section.translations %}
   {% include "partials/header.html" %}
 
   {% set posts = get_section(path="marginalia/posts/_index.md", lang=lang) %}

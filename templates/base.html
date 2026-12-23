@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="{{ lang }}">
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% set site = config.languages[config.default_language] | default(value=config) %}
+  {% set site = config.languages.en or config %}
   <meta name="description" content="{{ site.description }}">
   {% block title %}
     {% if page is defined %}
@@ -22,7 +22,7 @@
   <script defer src="/navigation.js"></script>
 </head>
 
-<body>
+<body{% if lang == "ru" %} lang="ru"{% endif %}>
   {% block body %}{% endblock body %}
 </body>
 
