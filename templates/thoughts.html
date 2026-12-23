@@ -10,15 +10,13 @@
         <nav class="tree" aria-label="Articles">
           <p><mark>$ ls -lt ~/thoughts/</mark></p>
           <ul>
-            {% set ru = get_section(path="thoughts/_index.md", lang="ru") %}
-            {% for pages in [section.pages, ru.pages] %}{% for thought in pages %}
-              {% if thought.lang == "ru" and thought.translations | length > 1 %}{% continue %}{% endif %}
+            {% for thought in section.pages %}
               <li>
                 {% set published = thought.date | date(format="%Y-%m-%d") %}
                 <time datetime="{{ published }}">{{ published }}</time>
-                <a href="{{ thought.permalink | safe }}">{{ thought.toc[0].title if thought.toc else thought.title }}</a>
+                <a href="{{ thought.permalink | safe }}">{{ thought.toc[0].title | default(value=thought.title) }}</a>
               </li>
-            {% endfor %}{% endfor %}
+            {% endfor %}
           </ul>
         </nav>
       </div>
