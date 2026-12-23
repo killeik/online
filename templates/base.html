@@ -20,11 +20,11 @@
       <title>grimoire://{{ config.title }}/</title>
     {% endif %}
   {% endblock title %}
-  <link rel="stylesheet" href="{{ get_url(path='main.css') | safe }}">
-  <link rel="preload" href="{{ get_url(path='vga.woff2') | safe }}" as="font" type="font/woff2" crossorigin>
-  <link rel="alternate" type="application/atom+xml" title="{{ config.title }}" href="{{ get_url(path='feed.xml') | safe }}">
-  <link rel="icon" href="{{ get_url(path='favicon.png') | safe }}">
-  <script defer src="{{ get_url(path='navigation.js') | safe }}"></script>
+  <link rel="stylesheet" href="/main.css">
+  <link rel="preload" href="/vga.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="alternate" type="application/atom+xml" title="{{ config.title }}" href="/feed.xml">
+  <link rel="icon" href="/favicon.png">
+  <script defer src="/navigation.js"></script>
 </head>
 
 <body>
