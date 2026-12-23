@@ -3,7 +3,7 @@ $foreground: #faebd7;
 $background: #000;
 $gray: #444;
 $scale: min(2.3vw, 1.5rem);
-$font-main: VGA, Braille, 'VGA Cyrillic', monospace;
+$font-main: VGA, monospace;
 
 @mixin glow($duration) {
 	animation: glow $duration ease-in-out infinite alternate;
@@ -16,14 +16,14 @@ $font-main: VGA, Braille, 'VGA Cyrillic', monospace;
 }
 
 @font-face {
-	font-family: Braille;
+	font-family: VGA;
 	src: url(/braille.woff2) format('woff2');
 	font-display: block;
 	unicode-range: U+2800-28FF;
 }
 
 @font-face {
-	font-family: 'VGA Cyrillic';
+	font-family: VGA;
 	src: url(/vga-ru.woff2) format('woff2');
 	font-display: block;
 	unicode-range: U+0401, U+0410-044F, U+0451;
@@ -56,12 +56,15 @@ a {
 		opacity: 0.6;
 	}
 
-	&.primary {
+	&.primary,
+	header & {
 		text-decoration: none;
 	}
 }
 
-.primary {
+.primary,
+header a,
+header summary {
 	color: $primary;
 	@include glow(1.3s);
 }
@@ -70,7 +73,7 @@ a {
 	color: $gray;
 }
 
-ul > li::marker {
+ul>li::marker {
 	content: '+ ';
 	color: $primary;
 }
@@ -78,7 +81,7 @@ ul > li::marker {
 ul,
 ol {
 	margin: auto;
-	padding-inline-start: 2ch;
+	padding-left: 2ch;
 }
 
 h1,
@@ -87,7 +90,7 @@ h3,
 h4,
 h5,
 h6 {
-	font-weight: normal;
+	font-weight: 400;
 	text-align: center;
 	margin: 0.3em auto;
 }
@@ -110,20 +113,51 @@ th {
 	padding: 0 0.5em;
 }
 
-.left { text-align: left; }
+.left {
+	text-align: left;
+}
 
 .tree {
-	p { margin: 0 0 0.25em; }
+	p {
+		margin: 0 0 0.25em;
+	}
+
 	ul {
 		padding-left: 4ch;
 		font-size: clamp(1rem, 4vw, 1.3rem);
 		line-height: 1.4;
 	}
-	li::marker { content: '|-- '; color: $gray; }
-	li:last-child::marker { content: '`-- '; }
+
+	li::marker {
+		content: '|-- ';
+		color: $gray;
+	}
+
+	li:last-child::marker {
+		content: '`-- ';
+	}
 }
 
-nav.tree li > :first-child {
+header pre {
+	text-align: center;
+}
+
+@media (max-width: 40em) {
+	header details {
+		border-block: 2px dashed $gray;
+		padding: 0.3em 0;
+	}
+
+	header summary {
+		display: block;
+
+		&::before { content: '[+] '; }
+	}
+
+	header [open] summary::before { content: '[-] '; }
+}
+
+nav.tree li> :first-child {
 	display: inline-block;
 	min-width: 10ch;
 }
@@ -144,18 +178,21 @@ li a:is(:hover, :focus-visible) {
 	opacity: 1;
 }
 
-h2 > mark:only-child, a > small {
+h2>mark:only-child,
+a>small {
 	display: flex;
 	align-items: center;
 	gap: 1ch;
 }
 
-mark, mark a {
+mark,
+mark a {
 	color: $primary;
 	background: none;
 }
 
-h2 > mark:only-child::after, a > small::before {
+h2>mark:only-child::after,
+a>small::before {
 	content: "";
 	flex: 1;
 	border-top: 1px solid;
@@ -167,7 +204,7 @@ a:has(> small) {
 	overflow-wrap: anywhere;
 }
 
-a > small {
+a>small {
 	flex: auto;
 	color: $gray;
 
@@ -194,31 +231,40 @@ a > small {
 	}
 }
 
-dd { margin: 0 0 0.8em; }
+dd {
+	margin: 0 0 0.8em;
+}
 
 @media (min-width: 40em) {
 	dl {
 		display: grid;
 		grid-template-columns: 15ch 1fr;
 	}
+
+	header ::details-content { content-visibility: visible; }
+	header summary { display: none; }
+	header ul { display: flex; justify-content: space-evenly; padding: 0; }
+	header li { display: block; }
 }
 
 pre,
-pre code {
+code {
 	font-family: inherit;
-	overflow: visible;
+}
+
+pre {
 	color: $primary;
-	display: block;
 	margin: 0.5em 0;
 	font-size: $scale;
-	line-height: calc(#{$scale} * 0.95);
-	letter-spacing: calc(#{$scale} * -0.03);
+	line-height: 0.95;
+	letter-spacing: -0.03em;
 	@include glow(1.7s);
 }
 
 code[data-lang='braile'] {
-	font-size: calc(#{$scale} * 1.5);
-	line-height: calc(#{$scale} * 0.75);
+	display: block;
+	font-size: 1.5em;
+	line-height: 0.5;
 }
 
 @keyframes glow {
@@ -228,6 +274,6 @@ code[data-lang='braile'] {
 }
 
 hr {
-	border: none;
+	border: 0;
 	border-top: 0.3em dotted;
 }

@@ -1,17 +1,22 @@
-<header class="sidebyside">
-  <a href="{{ get_url(path='/') | safe }}" class="primary">
-    <pre><code data-lang="ascii">▄ •▄ •  ▄▄▌  ▄▄▌  ▄▄▄ .•  ▄ •▄      ▄▄ • ▄▄▄  •  • ▌ ▄ ·.       •  ▄▄▄  ▄▄▄ .
-█▌▄▌•██ ██•  ██•  ▀▄.▀·██ █▌▄▌•    ▐█ ▀ •▀▄ █·██ ·██ ▐███•     ██ ▀▄ █·▀▄.▀·
+<header>
+  <a href="/">
+    <pre>▄ •▄ •  ▄▄▌  ▄▄▌  ▄▄▄ .•  ▄ •▄      ▄▄ • ▄▄▄  •  • ▌ ▄ ·.       •  ▄▄▄  ▄▄▄ .
+█▌▄▌•██ ██•  ██•  ▀▄.▀·██ █▌▄▌•    ▐█ ▀ •▀▄ █·██ ·██ ▐███•      ██ ▀▄ █·▀▄.▀·
 ▐▀▀▄·▐█·██•  ██•  ▐▀▀•▄▐█·▐▀▀▄·    ▄█ ▀█▄▐▀▀▄ ▐█·▐█ ▌▐▌▐█· ▄█▀▄ ▐█·▐▀▀▄ ▐▀▀•▄
 ▐█.█▌▐█▌▐█▌▐▌▐█▌▐▌▐█▄▄▌▐█▌▐█.█▌    ▐█▄•▐█▐█•█▌▐█▌██ ██▌▐█▌▐█▌.▐▌▐█▌▐█•█▌▐█▄▄▌
-·▀  ▀▀▀▀.▀▀▀ .▀▀▀  ▀▀▀ ▀▀▀·▀  ▀    ·▀▀▀▀ .▀  ▀▀▀▀▀▀  █•▀▀▀ ▀█▄▀•▀▀▀.▀  ▀ ▀▀▀ </code></pre>
+·▀  ▀▀▀▀.▀▀▀ .▀▀▀  ▀▀▀ ▀▀▀·▀  ▀    ·▀▀▀▀ .▀  ▀▀▀▀▀▀  █•▀▀▀ ▀█▄▀•▀▀▀.▀  ▀ ▀▀▀ </pre>
   </a>
 
-  <nav class="sidebyside">
-    <a class="primary" href="{{ get_url(path='/web/', trailing_slash=true) | safe }}"> Webindex </a>
-    <a class="primary" href="{{ get_url(path='/marginalia/', trailing_slash=true) | safe }}"> Marginalia </a>
-    <a class="primary" href="{{ get_url(path='/tinkering/', trailing_slash=true) | safe }}"> Tinkering </a>
-    <a class="primary" href="{{ get_url(path='/thoughts/', trailing_slash=true) | safe }}"> Whispers </a>
-    <a class="primary" href="{{ get_url(path='/contact/', trailing_slash=true) | safe }}"> Summon </a>
-  </nav>
+  <details class="tree">
+    <summary>MENU</summary>
+    <nav>
+      <ul>
+        <li><a href="/web/">Webindex</a></li>
+        <li><a href="/marginalia/">Marginalia</a></li>
+        <li><a href="/tinkering/">Tinkering</a></li>
+        <li><a href="/thoughts/">Whispers</a></li>
+        <li><a href="/contact/">Summon</a></li>
+      </ul>
+    </nav>
+  </details>
 </header>
