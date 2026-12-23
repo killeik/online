@@ -33,8 +33,7 @@ template = "page.html"
 </nav>
 </div>
 
-<details>
-<summary>Why I keep tinkering</summary>
+## Why I keep tinkering
 
 I'm constantly trying to improve my environment.
 Whatever I do, if I know I'm going to be doing it for a long time, I try to make the process more comfortable. Even before cooking, I need to clean the kitchen. Before exercising, I need comfortable clothes and drinking water nearby.
@@ -46,8 +45,6 @@ And to be honest, I find it very interesting and fun!
 I change [distributions](https://eylenburg.github.io/os_comparison.htm), terminals, environments, and on and on.
 
 The tools I keep using usually have something in common: they give me control without making the whole system feel like homework. I like software that is understandable, local-first when possible, hackable when needed, and pleasant enough that I do not have to fight it every day.
-
-</details>
 
 <small id="current-tools-are-highlighted-in-red"><mark>+</mark> Currently in use</small>
 
