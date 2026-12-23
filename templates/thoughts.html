@@ -16,7 +16,7 @@
               <li>
                 {% set published = thought.date | date(format="%Y-%m-%d") %}
                 <time datetime="{{ published }}">{{ published }}</time>
-                <a href="{{ thought.permalink | safe }}">{{ thought.toc[0].title | default(value=thought.title) }}</a>
+                <a href="{{ thought.permalink | safe }}">{{ thought.toc[0].title if thought.toc else thought.title }}</a>
               </li>
             {% endfor %}{% endfor %}
           </ul>
