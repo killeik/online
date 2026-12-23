@@ -9,7 +9,7 @@ template = "page.html"
 
 # SUMMON <mark>ME</mark> {.left}
 
-<mark>$ tree ~/contact/</mark>
+<mark>$ pinky killeik</mark>
 
 - Telegram [@killeik](http://t.me/killeik)
 - GitHub [killeik](https://github.com/killeik)
