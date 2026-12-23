@@ -132,15 +132,10 @@ header pre {
 	text-align: center;
 }
 
-header nav {
-	justify-content: space-evenly;
-	align-items: baseline;
-	display: flex;
-}
+header nav { justify-content: space-evenly; align-items: baseline; display: flex; }
 
 @media (width < 40em) {
 	header details { flex: 1; }
-
 	header nav {
 		border-block: 2px dashed $gray;
 		padding: 0.3em 0;
