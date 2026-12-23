@@ -3,14 +3,14 @@
 {% block body %}
   {% include "partials/header.html" %}
 
-  {% set posts = get_section(path="marginalia/posts/_index.md") %}
+  {% set posts = get_section(path="marginalia/posts/_index.md", lang=lang) %}
   <article>
     {{ section.content | safe }}
 
     <div class="marginalia-feed">
       {% for post in posts.pages %}
         <article class="marginalia-post">
-          <a class="primary" href="{{ post.permalink | safe }}">
+          <a class="primary" href="{{ post.path | safe }}">
             <time datetime="{{ post.date | date(format='%Y-%m-%d') }}">{{ post.date | date(format="%b %-d, %Y") }}</time>
           </a>
           {{ post.content | safe }}

@@ -7,9 +7,9 @@
 ·▀  ▀▀▀▀.▀▀▀ .▀▀▀  ▀▀▀ ▀▀▀·▀  ▀    ·▀▀▀▀ .▀  ▀▀▀▀▀▀  █•▀▀▀ ▀█▄▀•▀▀▀.▀  ▀ ▀▀▀ </pre>
   </a>
 
-  <details class="tree">
-    <summary>MENU</summary>
-    <nav>
+  <nav>
+    <details class="tree">
+      <summary>MENU</summary>
       <ul>
         <li><a href="/web/">Webindex</a></li>
         <li><a href="/marginalia/">Marginalia</a></li>
@@ -17,6 +17,14 @@
         <li><a href="/thoughts/">Whispers</a></li>
         <li><a href="/contact/">Summon</a></li>
       </ul>
-    </nav>
-  </details>
+    </details>
+    <span>
+      {%- set versions = page?.translations or section?.translations or [] -%}
+      {%- if versions | length >= 2 -%}
+        {%- if lang == "en" -%}<a href="/ru{{ current_path | safe }}">RU</a>
+        {%- else -%}<a href="{{ current_path[3:] | safe }}">EN</a>
+        {%- endif -%}
+      {%- endif -%}
+    </span>
+  </nav>
 </header>

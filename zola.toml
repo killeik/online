@@ -22,3 +22,5 @@ smart_punctuation = false
 [extra]
 author = "killeik"
 email = "sixwingedkilleik@gmail.com"
+
+[languages.ru]
