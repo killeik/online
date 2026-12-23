@@ -20,9 +20,10 @@
     </details>
     <span>
       {%- set versions = page?.translations or section?.translations or [] -%}
-      {%- if versions | length < 2 -%}EN
-      {%- elif lang == "en" -%}EN/<a href="/ru{{ current_path | safe }}">RU</a>
-      {%- else -%}<a href="{{ current_path[3:] | safe }}">EN</a>/RU
+      {%- if versions | length >= 2 -%}
+        {%- if lang == "en" -%}<a href="/ru{{ current_path | safe }}">RU</a>
+        {%- else -%}<a href="{{ current_path[3:] | safe }}">EN</a>
+        {%- endif -%}
       {%- endif -%}
     </span>
   </nav>
