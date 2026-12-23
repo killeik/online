@@ -1,16 +1,11 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{ lang }}">
 
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% if page is defined and page.description %}
-    <meta name="description" content="{{ page.description }}">
-  {% elif section is defined and section.description %}
-    <meta name="description" content="{{ section.description }}">
-  {% elif config.description %}
-    <meta name="description" content="{{ config.description }}">
-  {% endif %}
+  {% set site = config.languages[config.default_language] | default(value=config) %}
+  <meta name="description" content="{{ site.description }}">
   {% block title %}
     {% if page is defined %}
       <title>grimoire://{{ page.title }}/</title>
@@ -22,7 +17,7 @@
   {% endblock title %}
   <link rel="stylesheet" href="/main.css">
   <link rel="preload" href="/vga.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="alternate" type="application/atom+xml" title="{{ config.title }}" href="/feed.xml">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
   <link rel="icon" href="/favicon.png">
   <script defer src="/navigation.js"></script>
 </head>

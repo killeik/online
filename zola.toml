@@ -22,3 +22,8 @@ smart_punctuation = false
 [extra]
 author = "killeik"
 email = "sixwingedkilleik@gmail.com"
+
+[languages.ru]
+title = "Гримуар killeik"
+description = "Моя книга заклинаний в сети"
+generate_feeds = false

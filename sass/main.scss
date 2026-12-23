@@ -70,7 +70,7 @@ pre a {
 	animation: glow 1.5s infinite alternate;
 }
 
-.gray {
+.gray, header {
 	color: $gray;
 }
 
@@ -132,8 +132,16 @@ header pre {
 	text-align: center;
 }
 
-@media (max-width: 40em) {
-	header details {
+header nav {
+	justify-content: space-evenly;
+	align-items: baseline;
+	display: flex;
+}
+
+@media (width < 40em) {
+	header details { flex: 1; }
+
+	header nav {
 		border-block: 2px dashed $gray;
 		padding: 0.3em 0;
 	}
@@ -220,10 +228,10 @@ dd {
 		grid-template-columns: 15ch 1fr;
 	}
 
-	header ::details-content { content-visibility: visible; }
 	header summary { display: none; }
-	header ul { display: flex; justify-content: space-evenly; padding: 0; }
+	header details, header ::details-content, header ul { display: contents; }
 	header li { display: block; }
+	header span { min-width: 5ch; }
 }
 
 pre,

@@ -7,16 +7,29 @@
 ·▀  ▀▀▀▀.▀▀▀ .▀▀▀  ▀▀▀ ▀▀▀·▀  ▀    ·▀▀▀▀ .▀  ▀▀▀▀▀▀  █•▀▀▀ ▀█▄▀•▀▀▀.▀  ▀ ▀▀▀ </pre>
   </a>
 
-  <details class="tree">
-    <summary>MENU</summary>
-    <nav>
+  {% if lang == "ru" %}
+    {% set notes = get_section(path="marginalia/_index.md", lang="en", metadata_only=true) %}
+    {% set workshop = get_page(path="tinkering.md", lang="en") %}
+  {% endif %}
+  <nav>
+    <details class="tree">
+      <summary>MENU</summary>
       <ul>
         <li><a href="/web/">Webindex</a></li>
-        <li><a href="/marginalia/">Marginalia</a></li>
-        <li><a href="/tinkering/">Tinkering</a></li>
+        <li><a href="{% if lang == "ru" and notes.translations | length > 1 %}/ru{% endif %}/marginalia/">Marginalia</a></li>
+        <li><a href="{% if lang == "ru" and workshop.translations | length > 1 %}/ru{% endif %}/tinkering/">Tinkering</a></li>
         <li><a href="/thoughts/">Whispers</a></li>
         <li><a href="/contact/">Summon</a></li>
       </ul>
-    </nav>
-  </details>
+    </details>
+    <span>
+      {%- set links = page.translations if page is defined else versions | default(value=[{"lang":lang}]) -%}
+      {%- for v in links | sort(attribute="lang") -%}
+        {% if not loop.first %}/{% endif %}
+        {%- if v.lang == lang -%}{{ lang | upper }}
+        {%- else -%}<a href="{{ v.permalink | replace(from=config.base_url, to="") | safe }}">{{ v.lang | upper }}</a>
+        {%- endif -%}
+      {%- endfor -%}
+    </span>
+  </nav>
 </header>
