@@ -132,17 +132,6 @@ header pre {
 	text-align: center;
 }
 
-@media (max-width: 40em) {
-	header details {
-		border-block: 2px dashed $gray;
-		padding: 0.3em 0;
-	}
-
-	a>small {
-		display: none;
-	}
-}
-
 nav.tree li> :first-child {
 	display: inline-block;
 	min-width: 10ch;
@@ -185,7 +174,6 @@ a>small::before {
 a:has(> small) {
 	display: flex;
 	gap: 1ch;
-	overflow-wrap: anywhere;
 }
 
 a>small {
@@ -212,6 +200,18 @@ a>small {
 
 dd {
 	margin: 0 0 0.8em;
+}
+
+// Keep after a>small so display: none overrides display: flex on mobile
+@media (max-width: 40em) {
+	header details {
+		border-block: 2px dashed $gray;
+		padding: 0.3em 0;
+	}
+
+	a>small {
+		display: none;
+	}
 }
 
 @media (min-width: 40em) {
