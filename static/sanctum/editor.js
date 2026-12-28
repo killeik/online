@@ -85,7 +85,7 @@ function previewBody({ data, renderField }) {
 }
 
 CMS.registerPreviewTemplate('marginalia', ({ data, renderField }) =>
-  h('article', { className: 'marginalia-post' },
+  h('article', { className: 'post' },
     h('time', null, data.title || new Date().toLocaleDateString('en-US', {
       month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC',
     })),

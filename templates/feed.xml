@@ -13,7 +13,7 @@
   {% for page in pages %}
     <entry>
       <title>{{ page.title }}</title>
-      <link href="{{ page.permalink | safe }}" />
+      <link href="{% include 'partials/entry-url.html' %}" />
       {% if page.updated %}<updated>{{ page.updated | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>{% elif page.date %}<updated>{{ page.date | date(format="%Y-%m-%dT%H:%M:%S%:z") }}</updated>{% endif %}
       <id>{{ page.permalink | safe }}</id>
       <content type="html">{{ page.content | escape_html | safe }}</content>

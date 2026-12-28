@@ -7,7 +7,7 @@
     <h1>#{{ term.name }}</h1>
     <ul>
       {% for page in term.pages %}
-        <li><a href="{{ page.permalink | safe }}">{{ page.title }}</a></li>
+        <li><a href="{% include 'partials/entry-url.html' %}">{{ page.title }}</a></li>
       {% endfor %}
     </ul>
   </article>

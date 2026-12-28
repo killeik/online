@@ -31,9 +31,17 @@ slug:
   clean_accents: true
   sanitize_replacement: "_"
 
+i18n:
+  structure: multiple_files
+  locales: [en, ru]
+  default_locale: en
+  omit_default_locale_from_file_path: true
+  initial_locales: default
+
 collections:
   - name: "marginalia"
     label: "Marginalia"
+    i18n: true
     label_singular: "Marginalium"
     folder: "content/marginalia/posts"
     thumbnail: false
@@ -45,13 +53,14 @@ collections:
     editor:
       preview: true
     fields:
-      - { label: "Title", name: "title", widget: "datetime", format: "MMM D, YYYY", picker_utc: true, auto_now: [create], preview: false }
-      - { label: "Date", name: "date", widget: "datetime", picker_utc: true, auto_now: [create], preview: false }
-      - { name: "template", widget: "hidden", default: "marginalia-post.html" }
-      - { name: "taxonomies", widget: "hidden", default: { tags: ["marginalia"] } }
+      - { label: "Title", name: "title", widget: "datetime", format: "MMM D, YYYY", picker_utc: true, auto_now: [create], preview: false, i18n: duplicate }
+      - { label: "Date", name: "date", widget: "datetime", picker_utc: true, auto_now: [create], preview: false, i18n: duplicate }
+      - { name: "template", widget: "hidden", i18n: duplicate, default: "marginalia-post.html" }
+      - { name: "taxonomies", widget: "hidden", i18n: duplicate, default: { tags: ["marginalia"] } }
       - label: "What's on your mind?"
         name: body
         widget: richtext
+        i18n: true
         format: zola
         buttons: [bold, italic, code, link]
         editor_components: [code-block, primarylink, sidebyside, widthtocontent, linklist, youtube]

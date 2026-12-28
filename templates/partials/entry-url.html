@@ -1,0 +1,5 @@
+{%- if "marginalia/posts/" in page.relative_path -%}
+  {{- page.permalink | split(pat="/posts/") | first | safe -}}/#{{ page.slug }}
+{%- else -%}
+  {{- page.permalink | safe -}}
+{%- endif -%}

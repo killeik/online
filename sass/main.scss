@@ -166,12 +166,14 @@ a>small {
 	}
 }
 
-.marginalia-feed {
+.feed {
 	max-width: 35em;
 	margin: 1em auto;
 }
 
-.marginalia-post {
+.date { all: unset; }
+
+.post {
 	padding: 0.7em 0;
 
 	p {
@@ -206,8 +208,7 @@ dd {
 	}
 
 	header summary { display: none; }
-	header details, header ::details-content, header ul { display: contents; }
-	header li { display: block; }
+	header details, header ::details-content, header ul, header li { display: contents; }
 	header span { min-width: 2ch; }
 }
 

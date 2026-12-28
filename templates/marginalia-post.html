@@ -1,13 +1,5 @@
-{% extends "base.html" %}
-
-{% block body %}
-  {% include "partials/header.html" %}
-
-  <article class="marginalia-post">
-    <p><a class="primary" href="../../">&lt;-+- marginalia</a></p>
-    {% if page.date %}
-      <time datetime="{{ page.date | date(format='%Y-%m-%d') }}">{{ page.date | date(format="%b %-d, %Y") }}</time>
-    {% endif %}
-    {{ page.content | safe }}
-  </article>
-{% endblock body %}
+<!doctype html>
+<meta charset="utf-8">
+<meta http-equiv="refresh" content="0;url=../../#{{ page.slug }}">
+<link rel="canonical" href="../../#{{ page.slug }}">
+<a href="../../#{{ page.slug }}">{{ page.title }}</a>

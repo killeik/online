@@ -7,12 +7,12 @@
   <article>
     {{ section.content | safe }}
 
-    <div class="marginalia-feed">
+    <div class="feed">
       {% for post in posts.pages %}
-        <article class="marginalia-post">
-          <a class="primary" href="{{ post.path | safe }}">
+        <article class="post">
+          <h3 class="date" id="{{ post.slug }}"><a class="primary" href="#{{ post.slug }}">
             <time datetime="{{ post.date | date(format='%Y-%m-%d') }}">{{ post.date | date(format="%b %-d, %Y") }}</time>
-          </a>
+          </a></h3>
           {{ post.content | safe }}
         </article>
       {% endfor %}

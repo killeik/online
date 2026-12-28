@@ -24,3 +24,4 @@ author = "killeik"
 email = "sixwingedkilleik@gmail.com"
 
 [languages.ru]
+taxonomies = [{ name = "tags" }]
