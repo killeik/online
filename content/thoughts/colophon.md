@@ -1,14 +1,16 @@
 +++
+aliases = [ "/about/", "/thoughts/about/" ]
 title = "colophon"
 date = 2024-08-28
-updated = 2026-05-16T15:59:58+03:00
 template = "page.html"
+draft = false
 path = "colophon"
-aliases = ["/about/", "/thoughts/about/"]
+updated = 2026-05-16T15:59:58+03:00
 
 [taxonomies]
-tags = ["thought"]
+tags = [ "thought" ]
 +++
+
 # Colophon
 
 - This website is manifestation of what I actually like
@@ -29,7 +31,7 @@ My position changes. The expression of my position on the site is probably outda
 
 Mixed Markdown and [semantic HTML](https://www.w3.org/WAI/WCAG21/Techniques/html/H101), basic CSS, as little JS as posible.
 
-- Editing in [nvim](https://neovim.io/)
+- Editing in [helix](https://helix-editor.com/)
 - Code repository on [GitHub](https://github.com/killeik/online)
 - Rendering from templates/markdown with [Zola](https://www.getzola.org/)
 - Hosting on GitHub Pages
