@@ -1,0 +1,19 @@
+$primary: #e01b24;
+$foreground: #faebd7;
+$background: #000;
+$gray: #444;
+$scale: min(2.3vw, 1.5rem);
+$font-main: VGA, monospace;
+
+@mixin ascii {
+	margin: 0.5em 0;
+	font-size: $scale;
+	line-height: 0.95;
+	letter-spacing: -0.03em;
+}
+
+@keyframes glow {
+	to {
+		text-shadow: 0 0 0.4em $primary;
+	}
+}

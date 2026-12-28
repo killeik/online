@@ -1,0 +1,31 @@
+@use "typography" as *;
+
+.editing-note {
+	.field:is([data-key-path="title"], [data-key-path="date"]) {
+		display: none;
+	}
+
+	[data-key-path="body"] .lexical-root:not(.code) {
+		container-type: inline-size;
+		background: $background;
+		color: $foreground;
+		font: 1.3rem $font-main;
+		padding: 0.7em 1em;
+
+		p { margin: 0.5em 0; }
+
+		.code-block {
+			@include ascii;
+			font-size: min(2.3cqw, 1.5rem);
+			display: block;
+			padding: 0;
+			background: transparent;
+			font-family: inherit;
+			color: $primary;
+			animation: glow 1.5s infinite alternate;
+
+			&::before { display: none; }
+			span { color: inherit !important; font: inherit; }
+		}
+	}
+}

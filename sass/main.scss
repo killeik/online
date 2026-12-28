@@ -1,29 +1,6 @@
-$primary: #e01b24;
-$foreground: #faebd7;
-$background: #000;
-$gray: #444;
-$scale: min(2.3vw, 1.5rem);
-$font-main: VGA, monospace;
+@use "fonts";
 
-@font-face {
-	font-family: VGA;
-	src: url(/vga.woff2);
-	font-display: block;
-}
-
-@font-face {
-	font-family: VGA;
-	src: url(/braille.woff2);
-	font-display: block;
-	unicode-range: U+2800-28FF;
-}
-
-@font-face {
-	font-family: VGA;
-	src: url(/vga-ru.woff2);
-	font-display: block;
-	unicode-range: U+0401, U+0410-044F, U+0451;
-}
+@use "typography" as *;
 
 * {
 	box-sizing: border-box;
@@ -239,23 +216,12 @@ code {
 	font-family: inherit;
 }
 
-pre {
-	margin: 0.5em 0;
-	font-size: $scale;
-	line-height: 0.95;
-	letter-spacing: -0.03em;
-}
+pre { @include ascii; }
 
 code[data-lang='braile'] {
 	display: block;
 	font-size: 1.5em;
 	line-height: 0.5;
-}
-
-@keyframes glow {
-	to {
-		text-shadow: 0 0 0.4em $primary;
-	}
 }
 
 hr {

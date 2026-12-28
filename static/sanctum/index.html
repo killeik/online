@@ -7,8 +7,35 @@
 		<meta name="robots" content="noindex">
 		<title>grimoire://root@sanctum/</title>
 		<link rel="icon" href="/favicon.png">
+		<link rel="stylesheet" href="/fonts.css">
+		<link rel="stylesheet" href="/sanctum.css">
+		<style>
+			:root { background: #000; color-scheme: dark; font-synthesis-weight: none; }
+			:root::view-transition { background: #000; }
+			:root::view-transition-old(*) { display: none !important; }
+			:root::view-transition-new(*),
+			:root::view-transition-group(*) { animation: none !important; }
+			[aria-controls="page-container"] [aria-label="Assets"] { display: none; }
+			.note-summary { padding: .5em 0; white-space: normal; text-align: left; }
+			.note-summary time { color: #e01b24; }
+			.note-summary p {
+				display: -webkit-box;
+				-webkit-box-orient: vertical;
+				-webkit-line-clamp: 3;
+				overflow: hidden;
+				overflow-wrap: anywhere;
+				margin: .25em 0 0;
+				max-width: 70ch;
+				line-height: 1.3;
+			}
+		</style>
 	</head>
 	<body>
+		<script>
+			const newNote = '#/collections/marginalia/new';
+			if (!location.hash && !location.search) history.replaceState(null, '', newNote);
+		</script>
 		<script src="https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js"></script>
+		<script src="/sanctum/editor.js"></script>
 	</body>
 </html>

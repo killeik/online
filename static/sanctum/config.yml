@@ -4,15 +4,25 @@ backend:
   name: github
   repo: killeik/online
   branch: zola
-  squash_merges: true
   site_domain: d09d1d54-27d1-4d2b-b7c4-67dc5509d2ab
 
-publish_mode: editorial_workflow
+publish_mode: simple
 media_folder: "static/uploads"
 public_folder: "/uploads"
 
 site_url: "https://killeik.net"
 display_url: "https://killeik.net"
+app_title: "grimoire://root@sanctum/"
+theme:
+  colors:
+    accent: "#e01b24"
+    neutral: "#444444"
+    background: "#000000"
+  fonts:
+    body: VGA, monospace
+    monospace: VGA, monospace
+  border_radius: 0
+
 logo:
   src: "/favicon.png"
 
@@ -22,6 +32,30 @@ slug:
   sanitize_replacement: "_"
 
 collections:
+  - name: "marginalia"
+    label: "Marginalia"
+    label_singular: "Marginalium"
+    folder: "content/marginalia/posts"
+    thumbnail: false
+    sortable_fields:
+      - { field: date, default_sort: desc }
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{hour}}-{{minute}}-{{second}}"
+    format: "toml-frontmatter"
+    editor:
+      preview: true
+    fields:
+      - { label: "Title", name: "title", widget: "datetime", format: "MMM D, YYYY", picker_utc: true, auto_now: [create], preview: false }
+      - { label: "Date", name: "date", widget: "datetime", picker_utc: true, auto_now: [create], preview: false }
+      - { name: "template", widget: "hidden", default: "marginalia-post.html" }
+      - { name: "taxonomies", widget: "hidden", default: { tags: ["marginalia"] } }
+      - label: "What's on your mind?"
+        name: body
+        widget: richtext
+        format: zola
+        buttons: [bold, italic, code, link]
+        editor_components: [code-block, primarylink, sidebyside, widthtocontent, linklist, youtube]
+
   - name: "thoughts"
     label: "Whispers"
     label_singular: "Whisper"
@@ -30,45 +64,20 @@ collections:
     slug: "{{slug}}"
     format: "toml-frontmatter"
     editor:
-      preview: false
+      preview: true
     fields:
       - { label: "Title", name: "title", widget: "string" }
       - { label: "Date", name: "date", widget: "datetime", picker_utc: true }
       - { name: "template", widget: "hidden", default: "page.html" }
-      - label: "Taxonomies"
-        name: "taxonomies"
-        widget: "object"
-        fields:
-          - { name: "tags", widget: "hidden", default: ["thought"] }
-      - { label: "Draft", name: "draft", widget: "boolean", default: false, required: false }
-      - { label: "Body", name: "body", widget: "richtext" }
-
-  - name: "marginalia"
-    label: "Marginalia"
-    label_singular: "Marginalium"
-    folder: "content/marginalia/posts"
-    create: true
-    slug: "{{year}}-{{month}}-{{day}}-{{hour}}-{{minute}}-{{second}}"
-    format: "toml-frontmatter"
-    editor:
-      preview: false
-    fields:
-      - { label: "Title", name: "title", widget: "datetime", format: "MMM D, YYYY", picker_utc: true }
-      - { label: "Date", name: "date", widget: "datetime", picker_utc: true }
-      - { name: "template", widget: "hidden", default: "marginalia-post.html" }
-      - label: "Taxonomies"
-        name: "taxonomies"
-        widget: "object"
-        fields:
-          - { name: "tags", widget: "hidden", default: ["marginalia"] }
-      - { label: "Draft", name: "draft", widget: "boolean", default: false, required: false }
-      - { label: "Body", name: "body", widget: "richtext" }
+      - { name: "taxonomies", widget: "hidden", default: { tags: ["thought"] } }
+      - { name: "draft", widget: "hidden", default: false }
+      - { label: "Body", name: "body", widget: "richtext", format: "zola" }
 
   - name: "pages"
     label: "Main pages"
     format: "toml-frontmatter"
     editor:
-      preview: false
+      preview: true
     files:
       - label: "Webindex"
         name: "webindex"
@@ -77,7 +86,7 @@ collections:
           - { label: "Title", name: "title", widget: "string" }
           - { name: "template", widget: "hidden", default: "page.html" }
           - { name: "aliases", widget: "hidden", default: ["/web/websites/", "/web/webindex/"] }
-          - { label: "Body", name: "body", widget: "markdown" }
+          - { label: "Body", name: "body", widget: "richtext", format: "zola" }
       - label: "Home"
         name: "home"
         file: "content/_index.md"
@@ -85,7 +94,7 @@ collections:
           - { label: "Title", name: "title", widget: "string" }
           - { label: "Date", name: "date", widget: "datetime", required: false }
           - { name: "template", widget: "hidden", default: "home.html" }
-          - { label: "Body", name: "body", widget: "richtext" }
+          - { label: "Body", name: "body", widget: "richtext", format: "zola" }
       - label: "About"
         name: "about"
         file: "content/thoughts/about.md"
@@ -93,7 +102,7 @@ collections:
           - { label: "Title", name: "title", widget: "string" }
           - { label: "Date", name: "date", widget: "datetime", required: false }
           - { name: "template", widget: "hidden", default: "page.html" }
-          - { label: "Body", name: "body", widget: "richtext" }
+          - { label: "Body", name: "body", widget: "richtext", format: "zola" }
       - label: "Tinkering"
         name: "tinkering"
         file: "content/tinkering.md"
@@ -101,7 +110,7 @@ collections:
           - { label: "Title", name: "title", widget: "string" }
           - { label: "Date", name: "date", widget: "datetime", required: false }
           - { name: "template", widget: "hidden", default: "page.html" }
-          - { label: "Body", name: "body", widget: "richtext" }
+          - { label: "Body", name: "body", widget: "richtext", format: "zola" }
       - label: "Contact"
         name: "contact"
         file: "content/contact.md"
@@ -109,4 +118,4 @@ collections:
           - { label: "Title", name: "title", widget: "string" }
           - { label: "Date", name: "date", widget: "datetime", required: false }
           - { name: "template", widget: "hidden", default: "page.html" }
-          - { label: "Body", name: "body", widget: "richtext" }
+          - { label: "Body", name: "body", widget: "richtext", format: "zola" }
