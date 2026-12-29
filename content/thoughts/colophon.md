@@ -13,28 +13,22 @@ tags = [ "thought" ]
 
 # Colophon
 
-- This website is manifestation of what I actually like
-- I plan to gradually expand the lists in each category.
-For example, adding links to beautiful websites, useful tools, etc.
-- This page is a guideline for writing a website.
+<small>This used to be the homepage. Thank g-d it got replaced.</small>
 
-## About website content
+## What to expect
 
-- [Hypertextual maximalism](https://web.archive.org/web/20260404003048/https://libre.town/thoughts/entry_9.xhtml)
+- Stuff I adore, shrines, shitposts, links
+- My attempts at [hypertextual maximalism](https://web.archive.org/web/20260404003048/https://libre.town/thoughts/entry_9.xhtml) (not going that well so far)
 - [ASCII](https://ascii.co.uk/art) [art](https://www.asciiart.eu/image-to-ascii) is [beautiful](http://patorjk.com/software/taag/)!
-- And the boring part is to break free of mental barriers:
-This website is my subjective position and does not claim to be the objective truth.
-I will try to express my position honestly and without a huge disclaimer before each article.
-My position changes. The expression of my position on the site is probably outdated by now.
+- Everything's subjective, you don't exist and I've already changed my mind :D
 
-## Technologies
+## [Technologic](https://www.youtube.com/watch?v=D8K90hX4PrE)
 
 Mixed Markdown and [semantic HTML](https://www.w3.org/WAI/WCAG21/Techniques/html/H101), basic CSS, as little JS as posible.
 
-- Editing in [helix](https://helix-editor.com/)
-- Code repository on [GitHub](https://github.com/killeik/online)
-- Rendering from templates/markdown with [Zola](https://www.getzola.org/)
-- Hosting on GitHub Pages
+- I edit in [Helix](https://helix-editor.com/) with some help from the slop and marginalia posts from [Sveltia](https://sveltiacms.app/)
+- [GitHub](https://github.com/killeik/online) hosts both the repo and the site (might move to Neocities + Forgejo)
+- [Zola](https://www.getzola.org/) cooks the Markdown into HTML
 
 {% <sidebyside> %}
 

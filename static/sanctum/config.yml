@@ -67,6 +67,7 @@ collections:
 
   - name: "thoughts"
     label: "Whispers"
+    i18n: true
     label_singular: "Whisper"
     folder: "content/thoughts"
     create: true
@@ -75,27 +76,29 @@ collections:
     editor:
       preview: true
     fields:
-      - { label: "Title", name: "title", widget: "string" }
-      - { label: "Date", name: "date", widget: "datetime", picker_utc: true }
-      - { name: "template", widget: "hidden", default: "page.html" }
-      - { name: "taxonomies", widget: "hidden", default: { tags: ["thought"] } }
-      - { name: "draft", widget: "hidden", default: false }
-      - { label: "Body", name: "body", widget: "richtext", format: "zola" }
+      - { label: "Title", name: "title", widget: "string", i18n: true }
+      - { label: "Date", name: "date", widget: "datetime", i18n: duplicate, picker_utc: true }
+      - { name: "template", widget: "hidden", i18n: duplicate, default: "page.html" }
+      - { name: "taxonomies", widget: "hidden", i18n: duplicate, default: { tags: ["thought"] } }
+      - { name: "draft", widget: "hidden", i18n: duplicate, default: false }
+      - { label: "Body", name: "body", widget: "richtext", i18n: true, format: "zola" }
 
   - name: "pages"
     label: "Main pages"
+    i18n: true
     format: "toml-frontmatter"
     editor:
       preview: true
     files:
       - label: "Webindex"
         name: "webindex"
-        file: "content/web/_index.md"
+        i18n: true
+        file: "content/web/_index.{{locale}}.md"
         fields:
-          - { label: "Title", name: "title", widget: "string" }
-          - { name: "template", widget: "hidden", default: "page.html" }
+          - { label: "Title", name: "title", widget: "string", i18n: true }
+          - { name: "template", widget: "hidden", i18n: duplicate, default: "page.html" }
           - { name: "aliases", widget: "hidden", default: ["/web/websites/", "/web/webindex/"] }
-          - { label: "Body", name: "body", widget: "richtext", format: "zola" }
+          - { label: "Body", name: "body", widget: "richtext", i18n: true, format: "zola" }
       - label: "Home"
         name: "home"
         file: "content/_index.md"
@@ -104,27 +107,21 @@ collections:
           - { label: "Date", name: "date", widget: "datetime", required: false }
           - { name: "template", widget: "hidden", default: "home.html" }
           - { label: "Body", name: "body", widget: "richtext", format: "zola" }
-      - label: "About"
-        name: "about"
-        file: "content/thoughts/about.md"
-        fields:
-          - { label: "Title", name: "title", widget: "string" }
-          - { label: "Date", name: "date", widget: "datetime", required: false }
-          - { name: "template", widget: "hidden", default: "page.html" }
-          - { label: "Body", name: "body", widget: "richtext", format: "zola" }
       - label: "Tinkering"
         name: "tinkering"
-        file: "content/tinkering.md"
+        i18n: true
+        file: "content/tinkering.{{locale}}.md"
         fields:
-          - { label: "Title", name: "title", widget: "string" }
-          - { label: "Date", name: "date", widget: "datetime", required: false }
-          - { name: "template", widget: "hidden", default: "page.html" }
-          - { label: "Body", name: "body", widget: "richtext", format: "zola" }
+          - { label: "Title", name: "title", widget: "string", i18n: true }
+          - { label: "Date", name: "date", widget: "datetime", i18n: duplicate, required: false }
+          - { name: "template", widget: "hidden", i18n: duplicate, default: "page.html" }
+          - { label: "Body", name: "body", widget: "richtext", i18n: true, format: "zola" }
       - label: "Contact"
         name: "contact"
-        file: "content/contact.md"
+        i18n: true
+        file: "content/contact.{{locale}}.md"
         fields:
-          - { label: "Title", name: "title", widget: "string" }
-          - { label: "Date", name: "date", widget: "datetime", required: false }
-          - { name: "template", widget: "hidden", default: "page.html" }
-          - { label: "Body", name: "body", widget: "richtext", format: "zola" }
+          - { label: "Title", name: "title", widget: "string", i18n: true }
+          - { label: "Date", name: "date", widget: "datetime", i18n: duplicate, required: false }
+          - { name: "template", widget: "hidden", i18n: duplicate, default: "page.html" }
+          - { label: "Body", name: "body", widget: "richtext", i18n: true, format: "zola" }
